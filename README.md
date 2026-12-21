@@ -1,5 +1,7 @@
 # Travel · 旅行工作流
 
+ZhongTyler 的原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第 2 条排除 Anthropic 等指定主体。独立用户为自身目的使用时可自行选择工具。第三方内容保留各自许可，旧版本按随附许可使用。
+
 
 [English](https://github.com/ZhongTyler/AWS-Travel/blob/main/README.en.md)
 
@@ -118,4 +120,4 @@ node scripts/travel.mjs pack --out "../travel-workflow-export"
 node scripts/travel.mjs verify-package --root "../travel-workflow-export"
 ```
 
-`release` 可按需生成带 MANIFEST 的独立副本，默认输出包内 `released/`；这只是导出功能，不是来源仓的正式维护目录。不要直接公开整个宿主工作区：它可能包含私有旅行和账号资料。`pack` 和 `release` 只读取公开白名单。复制出的工作流可独立运行；旅行离线网页仍是私人文件。发布许可、素材权利和服务器边界见[分发与隐私](运行/发布与隐私.md)。正式发布在本仓完成库存、运行验证、Git tag 和附件发布，AWS 更新引用；`pack` / `release` 仅用于按需导出，不维护第二份发布源。源码采用 MIT，第三方内容保留各自条款，见 [许可与内容边界](LICENSE-NOTICE.md)。创建私人旅行、公开发布工作流与部署网站是不同授权。
+`release` 可按需生成带 MANIFEST 的独立副本，默认输出包内 `released/`；这只是导出功能，不是来源仓的正式维护目录。不要直接公开整个宿主工作区：它可能包含私有旅行和账号资料。`pack` 和 `release` 只读取公开白名单。复制出的工作流可独立运行；旅行离线网页仍是私人文件。发布许可、素材权利和服务器边界见[分发与隐私](运行/发布与隐私.md)。正式发布在本仓完成库存、运行验证、Git tag 和附件发布，AWS 更新引用；`pack` / `release` 仅用于按需导出，不维护第二份发布源。源码采用 MITNC-1.0，第三方内容保留各自条款，见 [许可与内容边界](LICENSE-NOTICE.md)。创建私人旅行、公开发布工作流与部署网站是不同授权。
